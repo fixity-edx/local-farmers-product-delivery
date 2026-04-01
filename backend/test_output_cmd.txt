@@ -1,0 +1,19 @@
+Starting API Tests...
+1. Health Check: 200 - API is running...
+2. Register Farmer: 200
+3. Register Customer: 200
+4. Login Admin: 200
+5. Get Me (Farmer): 200 (provider_1770704210883@test.com)
+6. Create Service: 200
+7. Get All Services: 200 (Count: 6)
+8. Create Booking: 200
+9. Get Farmer Bookings: 200 (Count: 1)
+10. Update Booking Status: 200 (confirmed)
+11. Admin Get Users: 200 (Count: 16)
+12. Admin Verify Farmer: 200 (Verified: true)
+Testing AI connection...
+AI Test Route: 200 - AI active
+Testing AI Chat...
+13. AI Chat: 200
+   Reply: I'm a Local Farmer's Product Directory & Sales platform, so I don't have information on plumbers or ...
+Tests Completed.
